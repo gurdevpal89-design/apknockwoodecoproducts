@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP KNOCKWOOD ECO PRODUCTS</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7f4;
+    color: #24382a;
+}
+header {
+    background: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 3px solid #24833b;
+}
+header img {
+    width: 500px;
+    height: auto;
+    display: block;
+}
+nav a {
+    color: #185c2a;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+}
+.hero {
+    background: #176b35;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+.layout {
+    display: flex;
+    gap: 25px;
+    padding: 30px 5%;
+}
+aside {
+    width: 230px;
+    flex-shrink: 0;
+}
+aside a {
+    display: block;
+    padding: 14px;
+    background: white;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #23452c;
+}
+.catalogue {
+    flex: 1;
+    min-width: 0;
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+.product {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding: 12px;
+    box-shadow: 0 3px 10px #00000010;
+}
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+button {
+    background: #23843b;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+footer {
+    background: #124d28;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+@media(max-width: 800px) {
+    .layout {
+        flex-direction: column;
+    }
+    aside {
+        width: 100%;
+    }
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+    padding: 15px 5%;
+    background: white;
+}
+
+header img {
+    width: 220px;
+    height: auto;
+}
+
+.company-name h1 {
+    font-size: 36px;
+    color: #176b35;
+    margin: 0;
+}
+
+.company-name p {
+    font-size: 18px;
+    color: #444;
+}
+
+.navbar {
+    background: #176b35;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background: #124d28;
+    border-radius: 5px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 0;
+}
+
+header img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+.company-name {
+    flex: 1;
+    text-align: center;
+}
+
+.company-name h1 {
+    font-size: 52px;
+    color: #176b35;
+    margin: 0;
+}
+
+.company-name p {
+    font-size: 26px;
+    text-align: center;
+    margin: 10px 0 0;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+    .company-name h1 {
+        font-size: 30px;
+    }
+
+    .company-name p {
+        font-size: 18px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+}
+.navbar .inquiry-btn {
+    background: #7ac143;
+    color: white;
+    border-radius: 8px;
+    padding: 12px 22px;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.navbar .inquiry-btn:hover {
+    background: #5ca32b;
+}
+.info-section {
+    padding: 45px 8%;
+    text-align: center;
+    background: white;
+    margin: 15px 0;
+}
+
+.info-section h2 {
+    color: #176b35;
+    font-size: 36px;
+}
+
+.info-section p {
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 15px auto;
+}
+#inquiryForm {
+    max-width: 500px;
+    margin: auto;
+}
+
+#inquiryForm input,
+#inquiryForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#inquiryForm button {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    background: #176b35;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="images/logo.png" alt="AP Logo">
+
+    <div class="company-name">
+        <h1>AP KNOCKWOOD ECO PRODUCTS</h1>
+        <p>Packaging Today, Greener Tomorrow.</p>
+    </div>
+</header>
+
+<nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#company">Company Profile</a>
+    <a href="#products">Products</a>
+  <a href="#products">Catalogue</a>
+    <a href="#export">Export</a>
+    <a href="#sustainability">Sustainability</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#contact" class="inquiry-btn">Send Inquiry ➤</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to Our Eco Products</h2>
+    <p>Manufacturer &amp; Supplier of Disposable
+       Paper Plates, Dona &amp; Pattal.</p>
+</section>
+<section id="company" class="info-section">
+    <h2>Company Profile</h2>
+
+    <p>
+          AP Knockwood Eco Products is a manufacturer
+          and supplier of eco-friendly disposable
+          paper plates, dona and pattal.
+    </p>
+
+    <p>
+          We focus on quality, sustainable packaging
+          and wholesale supply.
+    </p>
+</section>
+<section id="export" class="info-section">
+    <h2>Export</h2>
+    <p>For international and bulk order enquiries,
+       please contact our team.</p>
+</section>
+
+<section id="sustainability" class="info-section">
+    <h2>Sustainability</h2>
+    <p>Packaging Today, Greener Tomorrow.</p>
+    <p>Our focus is on eco-friendly disposable
+       tableware and responsible packaging.</p>
+</section>
+
+<div class="layout">
+
+    <aside>
+        <h2>Categories</h2>
+        <a href="#products">All Products</a>
+    </aside>
+
+    <section class="catalogue" id="products">
+        <h2>Our Product Catalogue</h2>
+
+        <div class="products" id="productGrid"></div>
+
+    </section>
+
+</div>
+
+<<section id="contact" class="info-section">
+
+    <h2>Send Inquiry</h2>
+
+    <p>Business Email:
+    <a href="mailto:apknockwood@gmail.com">
+    apknockwood@gmail.com</a></p>
+
+    <p>Inquiry Email:
+    <a href="mailto:inquiry.apknockwood@gmail.com">
+    inquiry.apknockwood@gmail.com</a></p>
+
+   <form id="inquiryForm">
+
+    <input type="text" name="name"
+           placeholder="Your Name" required>
+
+    <input type="text" name="company"
+           placeholder="Company Name">
+
+    <input type="tel" name="phone"
+           placeholder="Mobile Number" required>
+
+    <input type="email" name="email"
+           placeholder="Email Address" required>
+
+    <textarea name="message"
+              placeholder="Your Product Requirement"
+              rows="5" required></textarea>
+
+    <button type="submit">Send Inquiry ➤</button>
+
+</form>
+
+</section>
+
+<footer>
+    <h2>AP KNOCKWOOD ECO PRODUCTS</h2>
+    <p>Packaging Today, Greener Tomorrow.</p>
+</footer>
+
+<script>
+const images = [
+    "1.jpg", "2.jpg", "3.jpg", "4.jpg",
+    "5.jpg", "6.jpg", "7.jpg", "8.jpg"
+];
+
+const grid = document.getElementById("productGrid");
+
+images.forEach((file, index) => {
+    grid.innerHTML += `
+        <div class="product">
+            <img src="images/${file}"
+                 alt="Product ${index + 1}">
+            <h3>Product ${index + 1}</h3>
+        </div>
+    `;
+});
+document.getElementById("inquiryForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const data = new FormData(this);
+
+    const subject = "New Product Inquiry";
+
+    const message =
+        "Name: " + data.get("name") + "\n" +
+        "Company: " + data.get("company") + "\n" +
+        "Phone: " + data.get("phone") + "\n" +
+        "Email: " + data.get("email") + "\n" +
+        "Requirement: " + data.get("message");
+
+    window.location.href =
+        "mailto:inquiry.apknockwood@gmail.com" +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(message);
+});
+</script>
+
+</body>
+</html>
